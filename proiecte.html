@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="Proiectele ICH Studio — Aplicații Android, animații 3D și jocuri independente.">
+  <title>Proiecte — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu index.html) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- LOGO -->
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- MENIU PRINCIPAL: simplu, fără dropdown; clasa "active" este pe Proiecte -->
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a class="active" href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL AL PAGINII
+       ========================================================= -->
+  <main>
+
+    <!-- 2. ANTET PAGINĂ (Banda petrol de sus cu titlul paginii) -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="hero-kicker">PORTOFOLIU · ICH STUDIO</span>
+        <h1>Proiectele mele, <em>construite pas cu pas.</em></h1>
+        <p>
+          Fiecare proiect pornește dintr-o nevoie practică sau dintr-o idee creativă. Alege categoria care te interesează pentru detalii și progres real.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. CELE 3 CATEGORII DE PROIECTE -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="projects-stack">
+
+          <!-- =================================================
+               CATEGORIA 1: APLICAȚII
+               Când faci o aplicație nouă pe viitor:
+               1. Mai adaugi un <li> în lista de mai jos
+               2. Mai adaugi un buton <a class="btn ..."> în .showcase-actions
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <span class="badge badge-active">Software & Android</span>
+              <h2>Aplicații</h2>
+              <p>
+                Instrumente practice gândite din nevoi reale de zi cu zi — simple, logice, ușor de folosit și fără reclame agresive.
+              </p>
+              <ul class="showcase-points">
+                <li><strong>FlowAlarm by ICH</strong> — alarme automate și organizare pentru programul în ture (în testare închisă)</li>
+                <li><strong>FlowAlarm Pro</strong> — funcții avansate și partajare de program (planificat)</li>
+                <li>Construite pas cu pas, testate real înainte de lansare</li>
+              </ul>
+              <!-- Un singur buton care duce către pagina dedicată categoriei Aplicații -->
+              <div class="showcase-actions">
+                <a class="btn btn-primary" href="aplicatii.html">Aplicații →</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ (placeholder curat pe albastru petrol) -->
+            <div class="showcase-media">
+              <div class="media-monogram">0<span>1</span></div>
+              <span class="media-caption">Aplicații · Android</span>
+            </div>
+          </article>
+
+          <!-- =================================================
+               CATEGORIA 2: ANIMAȚII
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <span class="badge badge-creative">Animație 3D · Video</span>
+              <h2>Animații</h2>
+              <p>
+                Lumi și personaje originale 3D, construite cu un stil vizual unitar (Ligne Claire 3D) și povești scurte, curate.
+              </p>
+              <ul class="showcase-points">
+                <li><strong>Mimi</strong> — serie de scurtmetraje 3D în format vertical (9:16)</li>
+                <li>Personaje originale dezvoltate cu fișe de identitate proprii</li>
+                <li>Publicate pe YouTube, YouTube Kids și TikTok</li>
+              </ul>
+              <div class="showcase-actions">
+                <a class="btn btn-primary" href="animatii.html">Animații →</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ -->
+            <div class="showcase-media">
+              <div class="media-monogram">0<span>2</span></div>
+              <span class="media-caption">Animații 3D · 9:16</span>
+            </div>
+          </article>
+
+          <!-- =================================================
+               CATEGORIA 3: JOCURI
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <span class="badge badge-wip">În dezvoltare · Concept</span>
+              <h2>Jocuri</h2>
+              <p>
+                Concepte de jocuri de strategie și puzzle, unde logica clară și regulile simple contează mai mult decât efectele complicate.
+              </p>
+              <ul class="showcase-points">
+                <li><strong>Proiect tactic pe grilă</strong> — joc turn-based inspirat din mecanici clasice de tablă</li>
+                <li>Documentație de design și prototipare iterativă</li>
+                <li>Primele teste și imagini vor fi publicate aici pe măsură ce avansează</li>
+              </ul>
+              <div class="showcase-actions">
+                <a class="btn btn-outline-dark" href="jocuri.html">Jocuri →</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ -->
+            <div class="showcase-media">
+              <div class="media-monogram">0<span>3</span></div>
+              <span class="media-caption">Jocuri · Tactic & Puzzle</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PANOUL DE JOS (Contact / Feedback) -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">FEEDBACK & COLABORĂRI</span>
+            <h2>Ai testat un proiect sau ai o întrebare?</h2>
+            <p>Fiecare mesaj constructiv ajută proiectele să evolueze mai bine.</p>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="contact.html">Mergi la Contact →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       5. FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

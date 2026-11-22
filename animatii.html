@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="Animații 3D și proiecte video create de ICH Studio — Atelierul Magic al lui Mimi și seria MY LIFE.">
+  <title>Animații — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu restul site-ului) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a class="active" href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL
+       ========================================================= -->
+  <main>
+
+    <!-- 2. ANTET PAGINĂ -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <a class="back-link" href="proiecte.html">← Înapoi la Proiecte</a>
+
+        <span class="hero-kicker">CATEGORIE · ANIMAȚIE 3D & VIDEO</span>
+
+        <h1>Povești și personaje create <em>cu identitate proprie.</em></h1>
+
+        <p>
+          Scurtmetraje și serii animate construite pe un stil vizual coerent (Ligne Claire 3D), cu accent pe expresivitate, ritm curat și consistență de la un episod la altul.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. LISTA DE PROIECTE DE ANIMAȚIE -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="projects-stack">
+
+          <!-- =================================================
+               PROIECT 1: ATELIERUL MAGIC AL LUI MIMI
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <span class="badge badge-creative">Serie activă · 3D Vertical 9:16</span>
+
+              <h2>Atelierul Magic al lui Mimi</h2>
+
+              <p>
+                Scurtmetraje animate 3D construite în jurul lui Mimi, Ghosty și prietenilor lor — episoade scurte, expresive și curate, gândite pentru YouTube Shorts, TikTok și Reels.
+              </p>
+
+              <ul class="showcase-points">
+                <li>Personaje originale cu fișe stricte de consistență vizuală</li>
+                <li>Stil vizual Ligne Claire 3D cu contururi clare și culori echilibrate</li>
+                <li>Povești scurte fără zgomot vizual inutil</li>
+              </ul>
+
+              <!-- NOTĂ: Butonul duce spre mimi.html (o putem construi ulterior)
+                   SAU poți pune direct linkul canalului de YouTube / TikTok în loc de "mimi.html" -->
+              <div class="showcase-actions">
+                <a class="btn btn-primary" href="mimi.html">Explorează universul Mimi →</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ: când ai o imagine din images/, adaugi "has-image" și pui <img> -->
+            <div class="showcase-media">
+              <div class="media-monogram">MI<span>MI</span></div>
+              <span class="media-caption">3D Animation · 9:16</span>
+            </div>
+          </article>
+
+          <!-- =================================================
+               PROIECT 2: MY LIFE
+               (Dacă vrei să apară doar Mimi acum, ștergi acest bloc <article>)
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <span class="badge badge-wip">Serie narativă · Stil Noir</span>
+
+              <h2>MY LIFE</h2>
+
+              <p>
+                O serie animată cu atmosferă noir, bazată pe secvențe și povești reale, în care accentul cade pe autenticitate, lumină și stare, nu pe efecte spectaculoase.
+              </p>
+
+              <ul class="showcase-points">
+                <li>Format episodic cu ton matur și vizual contrastant</li>
+                <li>Scenarii inspirate din experiențe autentice</li>
+                <li>Dezvoltată treptat, în paralel cu proiectele principale ale studioului</li>
+              </ul>
+
+              <div class="showcase-actions">
+                <a class="btn btn-outline-dark" href="contact.html">Detalii & feedback →</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ -->
+            <div class="showcase-media">
+              <div class="media-monogram">MY<span>.</span></div>
+              <span class="media-caption">Noir Animated Series</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PANOUL DE JOS -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">CODUL VIZUAL ICH STUDIO</span>
+            <h2>Consistență înainte de viteză</h2>
+            <p>
+              Fiecare personaj și decor trece printr-o fișă tehnică proprie, astfel încât stilul să rămână ușor de recunoscut indiferent de episod.
+            </p>
+          </div>
+          <div>
+            <a class="btn btn-outline-dark" href="contact.html">Colaborări & mesaje →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       5. FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

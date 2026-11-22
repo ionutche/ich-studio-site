@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="Jurnalul oficial de update-uri și versiuni pentru aplicația Android FlowAlarm by ICH.">
+  <title>Update-uri FlowAlarm — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu restul site-ului) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a class="active" href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL
+       ========================================================= -->
+  <main>
+
+    <!-- 2. ANTET PAGINĂ -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <a class="back-link" href="flowalarm.html">← Înapoi la FlowAlarm</a>
+
+        <div class="product-hero-top">
+          <img class="product-hero-icon" src="assets/flowalarm-icon.png" alt="Logo FlowAlarm by ICH">
+          <span class="hero-kicker">JURNAL DE DEZVOLTARE · FLOWALARM</span>
+        </div>
+
+        <h1>Update-uri și progres <em>FlowAlarm.</em></h1>
+
+        <p>
+          Aici poți urmări transparent ce se schimbă de la o versiune la alta: funcții noi, reparații și direcțiile pe care lucrez acum.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. LISTA DE VERSIUNI (cea mai nouă sus) -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="updates-list">
+
+          <!-- =================================================
+               CUM ADAUGI UN UPDATE NOU PE VIITOR:
+               1. Copiezi tot blocul <article class="update-card is-latest">...</article>
+               2. Îl lipești chiar aici, deasupra celor vechi
+               3. De pe cardul vechi ștergi clasa "is-latest" și schimbi eticheta în "badge-creative"
+               ================================================= -->
+
+          <!-- VERSIUNEA CURENTĂ -->
+          <article class="update-card is-latest">
+            <div class="update-header">
+              <div class="update-meta">
+                <span class="badge badge-active">Versiunea curentă · Alpha</span>
+                <span class="update-version">v2.1.0</span>
+              </div>
+              <span class="update-date">Noiembrie 2026</span>
+            </div>
+
+            <h2>Testare închisă pe Google Play și rafinare UX</h2>
+            <p class="update-summary">
+              Aplicația a intrat în etapa de testare închisă pe Google Play Console, cu îmbunătățiri de stabilitate și claritate bazate pe primele teste reale.
+            </p>
+
+            <ul class="showcase-points">
+              <li>Publicarea build-urilor de test în Google Play Closed Testing Alpha</li>
+              <li>Optimizarea interfeței pentru o citire mai rapidă și mai aerisită</li>
+              <li>Colectarea primului registru structurat de feedback de la testeri</li>
+            </ul>
+          </article>
+
+          <!-- VERSIUNEA ANTERIOARĂ -->
+          <article class="update-card">
+            <div class="update-header">
+              <div class="update-meta">
+                <span class="badge badge-creative">Versiune anterioară</span>
+                <span class="update-version">v1.2.0</span>
+              </div>
+              <span class="update-date">Octombrie 2026</span>
+            </div>
+
+            <h2>Primul build funcțional testat zilnic pe Android</h2>
+            <p class="update-summary">
+              Prima versiune completă instalată pe telefon pentru verificarea în condiții reale a alarmelor și a programului de schimburi.
+            </p>
+
+            <ul class="showcase-points">
+              <li>Configurarea bazei tehnice Android și compilarea aplicației</li>
+              <li>Logica de bază pentru rutinele de trezire și calendarul de ture</li>
+              <li>Testare internă zilnică pentru fiabilitatea notificărilor</li>
+            </ul>
+          </article>
+
+          <!-- CE URMEAZĂ (ROADMAP) -->
+          <article class="update-card">
+            <div class="update-header">
+              <div class="update-meta">
+                <span class="badge badge-wip">În pregătire</span>
+                <span class="update-version">Roadmap</span>
+              </div>
+              <span class="update-date">Următoarele etape</span>
+            </div>
+
+            <h2>La ce lucrez pentru versiunile viitoare</h2>
+            <p class="update-summary">
+              Prioritățile curente înainte de lansarea publică, stabilite din nevoile reale ale utilizatorilor care lucrează în ture.
+            </p>
+
+            <ul class="showcase-points">
+              <li>Asistent de configurare pas cu pas (1–3 schimburi și rotații personalizate precum 24/72 sau 48/24)</li>
+              <li>Îmbunătățiri pentru Caietul Zilei și detecția suprapunerilor în program</li>
+              <li>Pregătirea funcțiilor opționale Pro (ore suplimentare și partajarea programului)</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PANOUL DE JOS (RAPORTARE BUG / FEEDBACK) -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">FEEDBACK TESTERI</span>
+            <h2>Ai observat ceva în ultima versiune?</h2>
+            <p>
+              Trimite-mi un mesaj cu modelul telefonului și ce s-a întâmplat — rezolvările intră direct în următorul update.
+            </p>
+            <a class="support-email" href="mailto:ich.studio.support@gmail.com">ich.studio.support@gmail.com</a>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="flowalarm.html">Înapoi la FlowAlarm →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       5. FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

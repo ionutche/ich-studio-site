@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="Despre Ionuț Chetreanu și ICH Studio — proiecte independente construite pas cu pas: aplicații Android, animații 3D și jocuri de logică.">
+  <title>Despre mine — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu restul site-ului) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- Clasa "active" este mutată pe Despre -->
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a href="proiecte.html">Proiecte</a>
+        <a class="active" href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL
+       ========================================================= -->
+  <main>
+
+    <!-- 2. ANTET PAGINĂ -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <span class="hero-kicker">DESPRE MINE · ICH STUDIO</span>
+
+        <h1>Salut, sunt <em>Ionuț Chetreanu.</em></h1>
+
+        <p>
+          Creator independent și autodidact. Sub numele ICH Studio construiesc pas cu pas aplicații practice pentru Android, animații 3D originale și concepte de jocuri de logică.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. POVESTEA PE SCURT (TEXT + CASETĂ VIZUALĂ) -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="about-intro">
+
+          <!-- Poți modifica liber paragrafele de mai jos cu cuvintele tale -->
+          <div class="about-text">
+            <span class="section-kicker">CINE SUNT</span>
+            <h2>Construiesc din nevoi reale și curiozitate</h2>
+            <p>
+              Nu am pornit dintr-o agenție mare, ci din dorința simplă de a face lucruri care chiar funcționează. Când am avut nevoie de o alarmă care să înțeleagă programul în ture, am început să construiesc <strong>FlowAlarm</strong>. Când am vrut să dau viață propriilor personaje și povești, am pus bazele universului <strong>Mimi</strong>.
+            </p>
+            <p>
+              Învăț direct prin practică — testez, greșesc, repar și păstrez doar ce are logică clară. Fiecare proiect de pe acest site este construit manual, de la primele schițe până la forma finală.
+            </p>
+            <p>
+              <strong>ICH Studio</strong> este locul unde adun toate aceste direcții la un loc, fără promisiuni umflate și fără grabă: public lucrurile atunci când sunt reale și merită încercate.
+            </p>
+          </div>
+
+          <!-- CASETA VIZUALĂ (monogramă temporară)
+               Când vrei să pui o poză cu tine sau un avatar din folderul images/:
+               1. Adaugi clasa "has-image" -> <div class="about-media has-image">
+               2. Înlocuiești cele 2 linii de mai jos cu:
+                  <img src="images/numele-pozei.jpg" alt="Ionuț Chetreanu — ICH Studio"> -->
+          <div class="about-media">
+            <div class="media-monogram">I<span>CH</span></div>
+            <span class="media-caption">Ionuț Chetreanu · Fondator</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CUM LUCREZ (PRINCIPII — reutilizează grila .features-grid) -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MOD DE LUCRU</span>
+          <h2>Principiile după care construiesc</h2>
+          <p>Indiferent dacă lucrez la o aplicație, la o animație sau la un joc, păstrez aceleași reguli simple.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>Simplitate și logică clară</h3>
+            <p>
+              Prefer soluțiile practice, ușor de înțeles și de folosit din prima — fără meniuri ascunse și fără elemente puse doar de decor.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Transparență 100%</h3>
+            <p>
+              Fără reclame agresive și fără abonamente ascunse. Iar atunci când folosesc unelte moderne sau AI în fluxul creativ, o spun deschis.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Pas cu pas, testat real</h3>
+            <p>
+              Nu trec la etapa următoare până nu verific că baza funcționează corect. Feedbackul sincer din testare valorează mai mult decât teoria.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Calitate înainte de viteză</h3>
+            <p>
+              Prefer să finalizez un proiect curat și stabil, care chiar ajută pe cineva, decât să lansez zece idei neterminate.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. UNELTE ȘI TEHNOLOGII FOLOSITE -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ATELIERUL DIGITAL</span>
+          <h2>Cu ce lucrez zi de zi</h2>
+          <p>O combinație de instrumente de cod, grafică vectorială și modelare 3D, alese pentru eficiență și control complet.</p>
+        </div>
+
+        <!-- Poți șterge sau adăuga oricâte etichete <span class="tool-tag"> vrei -->
+        <div class="tools-list">
+          <span class="tool-tag">HTML & CSS</span>
+          <span class="tool-tag">Android Studio</span>
+          <span class="tool-tag">GitHub & GitHub Pages</span>
+          <span class="tool-tag">Blender 3D</span>
+          <span class="tool-tag">Figma</span>
+          <span class="tool-tag">Inkscape</span>
+          <span class="tool-tag">GIMP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PANOUL DE JOS -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">PASUL URMĂTOR</span>
+            <h2>Vrei să vezi ce construiesc sau să îmi scrii?</h2>
+            <p>
+              Poți explora proiectele active ale studioului sau îmi poți trimite direct un mesaj pentru feedback ori colaborări.
+            </p>
+          </div>
+          <div class="showcase-actions">
+            <a class="btn btn-primary" href="proiecte.html">Vezi Proiectele →</a>
+            <a class="btn btn-outline-dark" href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

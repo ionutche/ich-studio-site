@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="Aplicații Android create de ICH Studio — începând cu FlowAlarm, sistemul de alarme pentru programul în ture.">
+  <title>Aplicații — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu restul site-ului) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- LOGO (păstrează aceeași variantă ca în index.html și proiecte.html) -->
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- MENIU PRINCIPAL: "Proiecte" rămâne activ pentru că Aplicații face parte din Proiecte -->
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a class="active" href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL AL PAGINII
+       ========================================================= -->
+  <main>
+
+    <!-- 2. ANTET PAGINĂ (Banda petrol de sus cu link înapoi la Proiecte) -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <!-- Link rapid de întoarcere la cele 3 categorii -->
+        <a class="back-link" href="proiecte.html">← Înapoi la Proiecte</a>
+
+        <span class="hero-kicker">CATEGORIE · APLICAȚII ANDROID</span>
+
+        <!-- Cuvintele dintre <em> și </em> apar cursive și portocalii -->
+        <h1>Aplicații construite pentru <em>viața reală.</em></h1>
+
+        <p>
+          Fiecare aplicație pornește dintr-o problemă concretă de zi cu zi — interfață curată, logică simplă și fără reclame care să încurce.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. LISTA DE APLICAȚII (aceeași structură de carduri ca pe proiecte.html) -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="projects-stack">
+
+          <!-- =================================================
+               APLICAȚIA 1: FLOWALARM BY ICH
+               Când faci o a doua aplicație pe viitor, doar copiezi
+               tot blocul <article class="showcase-card">...</article>
+               și îl pui imediat sub acesta.
+               ================================================= -->
+          <article class="showcase-card">
+            <div class="showcase-content">
+              <!-- Etichetă status: badge-active (portocaliu), badge-creative (albastru), badge-wip (gri) -->
+              <span class="badge badge-active">Testare închisă · Android</span>
+
+              <h2>FlowAlarm by ICH</h2>
+
+              <p>
+                Sistem de alarme și organizare gândit special pentru cei care lucrează în ture. Configurezi o singură dată ciclul schimburilor, iar aplicația ține pasul cu programul tău.
+              </p>
+
+              <!-- Puncte cheie ale aplicației -->
+              <ul class="showcase-points">
+                <li>Rutine automate pentru 1, 2 sau 3 schimburi și rotații personalizate</li>
+                <li>Caietul Zilei integrat direct în calendarul tău de muncă</li>
+                <li>Versiune de bază complet gratuită și fără reclame</li>
+              </ul>
+
+              <!-- Butoane: pagina produsului + jurnalul de update-uri -->
+              <div class="showcase-actions">
+                <a class="btn btn-primary" href="flowalarm.html">Deschide FlowAlarm →</a>
+                <a class="btn btn-outline-dark" href="flowalarm/updates.html">Update-uri FlowAlarm</a>
+              </div>
+            </div>
+
+            <!-- ZONA VIZUALĂ (monogramă temporară)
+                 Când punem o poză reală din images/, schimbăm clasa în "showcase-media has-image"
+                 și înlocuim cele 2 linii de mai jos cu:
+                 <img src="images/numele-pozei.jpg" alt="FlowAlarm by ICH"> -->
+            <!-- ZONA VIZUALĂ: iconița FlowAlarm din folderul assets/ -->
+            <div class="showcase-media">
+              <img class="media-icon" src="assets/flowalarm-icon.png" alt="Logo FlowAlarm by ICH">
+              <span class="media-caption">FLOW by ICH · Android</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ZONĂ DISCRETĂ „ÎN PREGĂTIRE” (reutilizează panoul care ți-a plăcut) -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">ÎN PREGĂTIRE</span>
+            <h2>Mai multe instrumente utile, pe rând</h2>
+            <p>
+              Nu grăbesc lansările. După stabilizarea FlowAlarm, aici vor apărea următoarele aplicații construite din nevoi practice reale.
+            </p>
+          </div>
+          <div>
+            <a class="btn btn-outline-dark" href="contact.html">Ai o sugestie? Scrie-mi →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       5. FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

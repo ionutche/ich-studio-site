@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII (nu trebuie modificate de obicei) -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB-UL BROWSERULUI -->
+  <meta name="description" content="ICH Studio — Aplicații Android practice, animații 3D și proiecte independente construite pas cu pas.">
+  <title>ICH Studio — Aplicații, Animație 3D & Proiecte Independente</title>
+
+  <!-- FONTURILE (DM Sans pentru text, Manrope pentru titluri) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS CU LOGO ȘI MENIU)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- LOGO: când vrei să pui o imagine din assets/, înlocuiești textul de aici -->
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- MENIU PRINCIPAL: clasa "active" pune linia portocalie sub pagina curentă -->
+      <!-- MENIU PRINCIPAL: simplu, fără dropdown; clasa "active" pune linia portocalie sub pagina curentă -->
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a class="active" href="index.html">Acasă</a>
+        <a href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL AL PAGINII
+       ========================================================= -->
+  <main>
+
+    <!-- 2. HERO (ZONA DE SUS PE ALBASTRU PETROL — fără butoane) -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <!-- Textul mic portocaliu de deasupra titlului -->
+        <span class="hero-kicker">ICH STUDIO · IONUȚ CHETREANU</span>
+
+        <!-- Titlul mare: cuvintele dintre <em> și </em> apar cursive și portocalii -->
+        <h1>Aplicații practice și lumi 3D, <em>construite pas cu pas.</em></h1>
+
+        <!-- Scurta descriere de sub titlu -->
+        <p class="hero-lead">
+          Un studio independent unde ideile prind formă — de la aplicații Android gândite pentru viața reală, până la animații 3D și jocuri.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. PROIECTE (CELE 3 CARDURI PRINCIPALE) -->
+    <section class="section section-projects" id="proiecte">
+      <div class="container">
+
+        <!-- Titlul secțiunii -->
+        <div class="section-header">
+          <span class="section-kicker">PORTOFOLIU</span>
+          <h2>Direcțiile ICH Studio</h2>
+          <p>Fiecare proiect are pagina lui dedicată, cu progres real, funcționalități și actualizări.</p>
+        </div>
+
+        <!-- Grila cu cele 3 carduri (pe telefon se pun automat unul sub altul) -->
+        <div class="projects-grid">
+
+          <!-- CARD 1: FLOWALARM -->
+          <article class="project-card">
+            <!-- Eticheta colorată: badge-active (portocaliu), badge-creative (albastru), badge-wip (gri) -->
+            <span class="badge badge-active">Testare închisă</span>
+            <h3>FlowAlarm</h3>
+            <p>
+              Sistem de alarme și organizare pentru programul în ture. Configurezi o dată, iar aplicația ține pasul cu schimburile tale — fără reclame.
+            </p>
+            <a class="card-link" href="flowalarm.html">Vezi pagina produsului <span>→</span></a>
+          </article>
+
+          <!-- CARD 2: MIMI -->
+          <article class="project-card">
+            <span class="badge badge-creative">Animație 3D</span>
+            <h3>Mimi</h3>
+            <p>
+              Serie de scurtmetraje animate 3D cu personaje originale, create în stil Ligne Claire pentru YouTube Shorts și TikTok.
+            </p>
+            <a class="card-link" href="mimi/index.html">Explorează universul <span>→</span></a>
+          </article>
+
+          <!-- CARD 3: GAMES -->
+          <article class="project-card">
+            <span class="badge badge-wip">În dezvoltare</span>
+            <h3>Games</h3>
+            <p>
+              Concepte de jocuri de strategie și puzzle, inspirate din mecanici clasice reinterpretate modern.
+            </p>
+            <a class="card-link" href="games/index.html">Vezi stadiul actual <span>→</span></a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       4. FOOTER (BARA DE JOS CU LINKURI LEGALE)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- Linkuri obligatorii pentru aplicație și site -->
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>

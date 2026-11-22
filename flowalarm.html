@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <!-- SETĂRI TEHNICE ALE PAGINII -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f1b24">
+
+  <!-- DESCRIEREA PENTRU GOOGLE ȘI TITLUL DIN TAB -->
+  <meta name="description" content="FlowAlarm by ICH — aplicație Android de alarme și organizare pentru programul în ture. Fără reclame, offline și ușor de configurat.">
+  <title>FlowAlarm by ICH — ICH Studio</title>
+
+  <!-- FONTURILE (identice cu restul site-ului) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       1. HEADER (BARA DE SUS — identică pe toate paginile)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <!-- LOGO (păstrează aceeași variantă ca în index.html și proiecte.html) -->
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <!-- MENIU PRINCIPAL: Proiecte rămâne activ -->
+      <nav class="main-nav" aria-label="Navigare principală">
+        <a href="index.html">Acasă</a>
+        <a class="active" href="proiecte.html">Proiecte</a>
+        <a href="despre.html">Despre</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       CONȚINUTUL PRINCIPAL AL PAGINII FLOWALARM
+       ========================================================= -->
+  <main>
+
+    <!-- 1. ANTET PRODUS (Hero pe albastru petrol cu iconiță și butoane) -->
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <!-- Link rapid înapoi la categoria Aplicații -->
+        <a class="back-link" href="aplicatii.html">← Înapoi la Aplicații</a>
+
+        <!-- Iconița din assets/ + eticheta de status -->
+        <div class="product-hero-top">
+          <img class="product-hero-icon" src="assets/flowalarm-icon.png" alt="Logo FlowAlarm by ICH">
+          <span class="hero-kicker">ANDROID · TESTARE ÎNCHISĂ GOOGLE PLAY</span>
+        </div>
+
+        <!-- Titlul și descrierea scurtă -->
+        <h1>FlowAlarm by ICH — alarme care <em>înțeleg turele tale.</em></h1>
+
+        <p>
+          Configurezi o singură dată ciclul tău de schimburi, iar aplicația gestionează automat orele de trezire și programul zilnic — simplu, offline și fără reclame.
+        </p>
+
+        <!-- BUTOANE PRINCIPALE:
+             Când ai linkul final de Google Play, înlocuiește "#" cu linkul complet (ex: https://play.google.com/...) -->
+        <div class="product-hero-actions">
+          <a class="btn btn-primary" href="#" target="_blank" rel="noopener">Google Play (în curând) →</a>
+          <a class="btn btn-outline-light" href="flowalarm-updates.html">Update-uri</a>
+          <a class="btn btn-outline-light" href="flowalarm-privacy.html">Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DE CE EXISTĂ FLOWALARM -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">POVESTEA PRODUSULUI</span>
+          <h2>De ce există FlowAlarm</h2>
+        </div>
+
+        <!-- Poți edita direct paragrafele de mai jos cu cuvintele tale -->
+        <div class="story-box">
+          <p>
+            Alarmele obișnuite din telefon sunt făcute pentru un program fix, de luni până vineri. Când lucrezi în schimburi (dimineață, după-amiază, noapte sau ture de 24 de ore), ajungi să pornești și să oprești manual zeci de alarme în fiecare săptămână — și e suficient să uiți una singură ca să îți dai ziua peste cap.
+          </p>
+          <p>
+            <strong>FlowAlarm by ICH</strong> a pornit exact din această nevoie reală: să configurezi o singură dată cum se rotesc turele tale, iar telefonul să știe singur când trebuie să te trezească și când ești liber.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CE ȘTIE SĂ FACĂ (FUNCȚIONALITĂȚI ACTIVE ACUM) -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">FUNCȚIONALITĂȚI</span>
+          <h2>Ce știe să facă aplicația</h2>
+          <p>Fără opțiuni care să încurce — doar lucrurile care chiar ajută când lucrezi în ture.</p>
+        </div>
+
+        <!-- Grilă 2x2: poți schimba textele sau mai poți adăuga un <article class="feature-card"> -->
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>1, 2 sau 3 schimburi și rotații personalizate</h3>
+            <p>
+              Suportă programul clasic în ture (dimineață, după-amiază, noapte), dar și rotații speciale precum 24/72, 48/24 sau 24/48.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Caietul Zilei integrat</h3>
+            <p>
+              Notezi rapid lucrurile importante direct pe zilele din calendarul tău, astfel încât să vezi imediat cum se potrivesc cu programul de muncă.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Offline, fără cont obligatoriu</h3>
+            <p>
+              Datele și programul tău rămân pe telefonul tău. Nu e nevoie să îți faci cont și aplicația funcționează fără internet.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <h3>Interfață curată, fără reclame</h3>
+            <p>
+              Concepută să fie ușor de citit chiar și la 5 dimineața — fără ferestre pop-up, fără bannere și fără distrageri.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CAPTURI DIN APLICAȚIE (GALERIE) -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PREZENTARE VIZUALĂ</span>
+          <h2>Capturi din aplicație</h2>
+          <p>Cum arată FlowAlarm în utilizarea de zi cu zi pe Android.</p>
+        </div>
+
+        <!-- CUM PUI POZELE REALE DIN FOLDERUL images/:
+             1. Pe div-ul "screen-frame", adaugi clasa "has-image" -> <div class="screen-frame has-image">
+             2. Ștergi cele 2 rânduri cu media-monogram/media-caption și pui:
+                <img src="images/numele-pozei.png" alt="Descriere ecran"> -->
+        <div class="screens-grid">
+
+          <!-- CAPTURA 1 -->
+          <div class="screen-card">
+            <div class="screen-frame">
+              <div class="media-monogram">0<span>1</span></div>
+              <span class="media-caption">Captură ecran principal</span>
+            </div>
+            <p class="screen-caption">Ecranul principal & alarma următoare</p>
+          </div>
+
+          <!-- CAPTURA 2 -->
+          <div class="screen-card">
+            <div class="screen-frame">
+              <div class="media-monogram">0<span>2</span></div>
+              <span class="media-caption">Captură calendar ture</span>
+            </div>
+            <p class="screen-caption">Calendarul schimburilor pe lună</p>
+          </div>
+
+          <!-- CAPTURA 3 -->
+          <div class="screen-card">
+            <div class="screen-frame">
+              <div class="media-monogram">0<span>3</span></div>
+              <span class="media-caption">Captură Caietul Zilei</span>
+            </div>
+            <p class="screen-caption">Caietul Zilei și notițe rapide</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GRATUIT VS. PRO (TRANSPARENȚĂ) -->
+    <section class="section section-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODEL CORECT</span>
+          <h2>Gratuit vs. Pro</h2>
+          <p>Fără abonamente agresive și fără reclame ascunse. Funcțiile de bază rămân gratuite.</p>
+        </div>
+
+        <div class="tiers-grid">
+          <!-- VARIANTA GRATUITĂ -->
+          <article class="tier-card">
+            <span class="badge badge-creative">Disponibil acum</span>
+            <h3>FlowAlarm Gratuit</h3>
+            <p>Tot ce ai nevoie ca să îți gestionezi zilnic programul în ture, fără niciun cost.</p>
+            <ul class="showcase-points">
+              <li>Alarme automate pentru programul tău în schimburi</li>
+              <li>Calendarul turelor și Caietul Zilei</li>
+              <li>100% fără reclame și fără cont obligatoriu</li>
+            </ul>
+          </article>
+
+          <!-- VARIANTA PRO -->
+          <article class="tier-card tier-pro">
+            <span class="badge badge-active">Opțional · În pregătire</span>
+            <h3>FlowAlarm Pro</h3>
+            <p>Funcții avansate pentru cei care vor control suplimentar sau coordonare cu colegii și familia.</p>
+            <ul class="showcase-points">
+              <li>Asistent de configurare rapidă pas cu pas</li>
+              <li>Evidență ore suplimentare și statistici de program</li>
+              <li>Partajare program și sincronizare cu echipa sau familia</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SUPORT & FEEDBACK (refolosește designul .now-panel) -->
+    <section class="section section-now">
+      <div class="container">
+        <div class="now-panel">
+          <div>
+            <span class="section-kicker">SUPORT & TESTARE</span>
+            <h2>Ai găsit un bug sau ai o idee pentru FlowAlarm?</h2>
+            <p>
+              Scrie-mi direct și spune-mi ce telefon folosești și ce ai observat. Fiecare mesaj ajută aplicația să devină mai bună.
+            </p>
+            <a class="support-email" href="mailto:ich.studio.support@gmail.com">ich.studio.support@gmail.com</a>
+          </div>
+          <div>
+            <a class="btn btn-primary" href="contact.html">Mergi la Contact →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER (BARA DE JOS — identică pe toate paginile)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html">
+        ICH <span>STUDIO</span>
+      </a>
+
+      <div class="footer-links">
+        <a href="flowalarm-privacy.html">Privacy Policy — FlowAlarm</a>
+        <a href="privacy.html">Confidențialitate site</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <span class="footer-copy">© 2026 ICH Studio</span>
+    </div>
+  </footer>
+
+</body>
+</html>
