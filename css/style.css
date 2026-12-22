@@ -1188,3 +1188,87 @@ h1, h2, h3 {
     padding: 24px 20px;
   }
 }
+/* ==========================================================================
+   16. FLOWALARM — PREZENTAREA VIZUALĂ A FUNCȚIONALITĂȚILOR
+   Clase dedicate acestei pagini, fără a modifica designul comun.
+   ========================================================================== */
+
+/* Grila are trei coloane pe desktop, iar cardurile au aceeași înălțime. */
+.flowalarm-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.flowalarm-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--white);
+}
+
+/* Captura stă într-o zonă vizuală distinctă, fără deformare sau tăiere. */
+.flowalarm-card-visual {
+  margin: 0;
+  padding: clamp(18px, 3vw, 32px);
+  display: grid;
+  place-items: center;
+  background: var(--bg-light);
+}
+
+.flowalarm-card-visual img {
+  display: block;
+  width: min(100%, 240px);
+  height: auto;
+  border: 5px solid var(--petrol-dark);
+  border-radius: 20px;
+  box-shadow: 0 10px 24px rgba(15, 27, 36, .12);
+}
+
+.flowalarm-card-copy {
+  padding: 22px 24px 26px;
+  flex: 1;
+}
+
+.flowalarm-card-copy h3 {
+  margin: 8px 0;
+  color: var(--ink);
+  font-size: 21px;
+}
+
+.flowalarm-card-copy p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.flowalarm-more {
+  margin-top: 32px;
+  text-align: center;
+}
+
+/* Ancora lasă loc antetului lipit de partea superioară a ecranului. */
+.flowalarm-details {
+  scroll-margin-top: 90px;
+}
+
+/* Tabletă: două coloane. Telefon: o singură coloană, fără scroll orizontal. */
+@media (max-width: 860px) {
+  .flowalarm-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .flowalarm-cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .flowalarm-card-visual img {
+    width: min(100%, 220px);
+  }
+}
