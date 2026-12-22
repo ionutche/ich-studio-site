@@ -1245,14 +1245,52 @@ h1, h2, h3 {
   color: var(--muted);
 }
 
-.flowalarm-more {
+/* Caseta «Cum funcționează» grupează introducerea și explicațiile extensibile. */
+.flowalarm-details {
   margin-top: 32px;
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--bg-light);
   text-align: center;
+  scroll-margin-top: 90px;
 }
 
-/* Ancora lasă loc antetului lipit de partea superioară a ecranului. */
-.flowalarm-details {
-  scroll-margin-top: 90px;
+/* Butonul nativ summary își schimbă eticheta când caseta se deschide. */
+.flowalarm-disclosure > summary {
+  display: inline-flex;
+  list-style: none;
+  cursor: pointer;
+}
+
+.flowalarm-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.flowalarm-show-less,
+.flowalarm-disclosure[open] .flowalarm-show-more {
+  display: none;
+}
+
+.flowalarm-disclosure[open] .flowalarm-show-less {
+  display: inline;
+}
+
+/* Conținutul detaliat apare sub buton numai când caseta este deschisă. */
+.flowalarm-details-content {
+  margin-top: 30px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+
+.flowalarm-details-content h3 {
+  margin: 0 0 8px;
+}
+
+.flowalarm-details-content p {
+  margin: 0;
+  color: var(--muted);
 }
 
 /* Tabletă: două coloane. Telefon: o singură coloană, fără scroll orizontal. */
