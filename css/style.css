@@ -1276,7 +1276,23 @@ h1, h2, h3 {
   display: inline;
 }
 
-/* Conținutul detaliat apare sub buton numai când caseta este deschisă. */
+/* Caseta deschisă rezervă loc pentru buton, după toate explicațiile.
+   Același buton nativ rămâne accesibil prin mouse, tastatură și atingere. */
+.flowalarm-disclosure[open] {
+  position: relative;
+  padding-bottom: 70px;
+}
+
+.flowalarm-disclosure[open] > summary {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  width: max-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+/* Conținutul detaliat apare numai când caseta este deschisă. */
 .flowalarm-details-content {
   margin-top: 30px;
   padding-top: 28px;
@@ -1331,8 +1347,10 @@ h1, h2, h3 {
 
 .flowalarm-detail-image img {
   display: block;
-  width: 100%;
+  /* Micșorăm captura cu 20%, păstrând proporțiile și centrarea. */
+  width: 80%;
   height: auto;
+  margin-inline: auto;
   border-radius: 12px;
 }
 
