@@ -1310,3 +1310,45 @@ h1, h2, h3 {
     width: min(100%, 220px);
   }
 }
+
+/* Explicațiile FlowAlarm: text și captură în două coloane egale. */
+.flowalarm-detail-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(20px, 4vw, 40px);
+  padding: clamp(16px, 3vw, 28px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+/* Capturile decupate păstrează proporțiile, fără mărire forțată. */
+.flowalarm-detail-image {
+  min-width: 0;
+  margin: 0;
+}
+
+.flowalarm-detail-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.flowalarm-detail-copy h3 {
+  margin: 8px 0 12px;
+  color: var(--ink);
+  font-size: clamp(20px, 3vw, 26px);
+}
+
+.flowalarm-detail-copy p {
+  line-height: 1.65;
+}
+
+/* Pe tabletă îngustă și telefon, textul precedă imaginea. */
+@media (max-width: 760px) {
+  .flowalarm-detail-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
