@@ -755,25 +755,6 @@ h1, h2, h3 {
   border-top: 1px solid var(--line);
 }
 
-/* Blocul „De ce există” */
-.story-box {
-  max-width: 780px;
-  background-color: var(--bg-light);
-  border: 1px solid var(--line);
-  border-left: 4px solid var(--blue);
-  border-radius: var(--radius);
-  padding: 28px 32px;
-}
-
-.story-box p {
-  color: var(--muted);
-  margin-bottom: 14px;
-}
-
-.story-box p:last-child {
-  margin-bottom: 0;
-}
-
 /* Grila de funcționalități (2 coloane pe desktop, 1 pe mobil) */
 .features-grid {
   display: grid;
@@ -800,91 +781,6 @@ h1, h2, h3 {
   margin-bottom: 0;
 }
 
-/* Galerie capturi de ecran din aplicație (3 coloane pe desktop) */
-.screens-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 22px;
-}
-
-.screen-card {
-  background-color: var(--bg-light);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 16px;
-  text-align: center;
-}
-
-/* Cadru de telefon (format vertical 9:16 — potrivit pentru capturi Android) */
-.screen-frame {
-  aspect-ratio: 9 / 16;
-  background: linear-gradient(145deg, var(--petrol-dark), var(--petrol-light));
-  border-radius: 8px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  margin-bottom: 14px;
-  border: 1px solid var(--line);
-}
-
-/* Când pui o captură reală din images/, adaugi clasa "has-image" pe .screen-frame */
-.screen-frame.has-image {
-  padding: 0;
-  background: var(--petrol-dark);
-}
-
-.screen-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.screen-caption {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink);
-  margin-bottom: 0;
-}
-
-/* Secțiunea Gratuit vs. Pro (2 coloane egale) */
-.tiers-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-}
-
-.tier-card {
-  background-color: var(--white);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 32px;
-  display: flex;
-  flex-direction: column;
-}
-
-.tier-card.tier-pro {
-  border-color: rgba(242, 99, 53, 0.45);
-}
-
-.tier-card h3 {
-  font-size: 24px;
-  margin-bottom: 8px;
-  color: var(--ink);
-}
-
-.tier-card > p {
-  color: var(--muted);
-  margin-bottom: 22px;
-}
-
-.tier-card .showcase-points {
-  margin-bottom: 0;
-}
-
 /* Email de suport evidențiat în panoul de jos */
 .support-email {
   display: inline-block;
@@ -899,14 +795,8 @@ h1, h2, h3 {
 
 /* Adaptare mobil pentru pagina de produs */
 @media (max-width: 860px) {
-  .features-grid,
-  .screens-grid,
-  .tiers-grid {
+  .features-grid {
     grid-template-columns: 1fr;
-  }
-
-  .story-box {
-    padding: 22px 20px;
   }
 }
 
