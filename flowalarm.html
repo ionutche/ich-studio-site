@@ -123,21 +123,28 @@
           </article>
         </div>
 
-        <!-- Butonul coboară către zona dedicată explicațiilor detaliate. -->
-        <div class="flowalarm-more">
-          <a class="btn btn-primary" href="#flowalarm-detalii">Află mai multe ↓</a>
-        </div>
-      </div>
-    </section>
+        <!-- 3. CUM FUNCȚIONEAZĂ — casetă extensibilă cu detalii opționale. -->
+        <section class="flowalarm-details" id="flowalarm-detalii" aria-labelledby="flowalarm-details-title">
+          <div class="section-header">
+            <span class="section-kicker">CUM FUNCȚIONEAZĂ</span>
+            <h2 id="flowalarm-details-title">Configurezi o dată. FlowAlarm se ocupă de rutină.</h2>
+            <p>Descoperă cum calendarul, alarmele și Caietul Zilei lucrează împreună.</p>
+          </div>
 
-    <!-- 3. DETALII — aici vor fi adăugate pe rând decupajele explicative. -->
-    <section class="section section-projects flowalarm-details" id="flowalarm-detalii" aria-labelledby="flowalarm-details-title">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">CUM FUNCȚIONEAZĂ</span>
-          <h2 id="flowalarm-details-title">Configurezi o dată. FlowAlarm se ocupă de rutină.</h2>
-          <p>Descoperă cum calendarul, alarmele și Caietul Zilei lucrează împreună.</p>
-        </div>
+          <!-- Elementul HTML details permite extinderea cu mouse, tastatură sau atingere. -->
+          <details class="flowalarm-disclosure">
+            <summary class="btn btn-primary">
+              <span class="flowalarm-show-more">Află mai multe ↓</span>
+              <span class="flowalarm-show-less">Arată mai puțin ↑</span>
+            </summary>
+
+            <!-- Zona în care adăugăm treptat decupajele și explicațiile. -->
+            <div class="flowalarm-details-content">
+              <h3>Panou, Calendar și Caietul Zilei</h3>
+              <p>Consultă programul săptămânii, adaptează turele și organizează activitățile zilei.</p>
+            </div>
+          </details>
+        </section>
       </div>
     </section>
 
