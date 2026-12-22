@@ -1294,6 +1294,9 @@ h1, h2, h3 {
 
 /* Conținutul detaliat apare numai când caseta este deschisă. */
 .flowalarm-details-content {
+  /* Separăm explicațiile vizuale fără a adăuga spații în HTML. */
+  display: grid;
+  gap: 20px;
   margin-top: 30px;
   padding-top: 28px;
   border-top: 1px solid var(--line);
