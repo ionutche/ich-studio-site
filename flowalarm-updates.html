@@ -17,6 +17,7 @@
 
   <!-- LEGĂTURA CĂTRE FIȘIERUL GLOBAL DE DESIGN -->
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/flowalarm-updates.css">
 </head>
 <body>
 
@@ -73,11 +74,74 @@
                3. De pe cardul vechi ștergi clasa "is-latest" și schimbi eticheta în "badge-creative"
                ================================================= -->
 
-          <!-- VERSIUNEA CURENTĂ -->
+          <!-- VERSIUNEA 2.2.4 — interfață nouă -->
           <article class="update-card is-latest">
             <div class="update-header">
               <div class="update-meta">
-                <span class="badge badge-active">Versiunea curentă · Alpha</span>
+                <span class="badge badge-active">Versiunea curentă</span>
+                <span class="update-version">v2.2.4</span>
+              </div>
+              <time class="update-date" datetime="2026-12-25">25 decembrie 2026</time>
+            </div>
+
+            <h2>O interfață nouă, mai clară și mai ușor de folosit</h2>
+            <p class="update-summary">
+              FlowAlarm 2.2.4 este disponibilă pe Google Play. Am regândit prezentarea informațiilor,
+              păstrând accentul pe alarme, ture și organizarea zilei.
+            </p>
+
+            <ul class="showcase-points">
+              <li>Teme luminoasă și întunecată redesenate, cu o paletă unitară.</li>
+              <li>Panou, Calendar și Caietul Zilei mai clare și mai ușor de parcurs.</li>
+              <li>Fereastra alarmei suprapuse este mai mare, cu ceas și butoane ușor de citit.</li>
+              <li>Ghidul rutinei și opțiunile de activitate sunt mai ușor de înțeles, în română și engleză.</li>
+              <li>Notificări de actualizare în aplicație prin Google Play.</li>
+            </ul>
+
+            <h3 class="update-gallery-heading">Noua interfață, în imagini</h3>
+            <p class="update-gallery-intro">Capturi reale din versiunea 2.2.4. Selectează o imagine pentru a o vedea la dimensiune completă.</p>
+            <div class="update-gallery">
+              <figure class="update-gallery-item">
+                <a href="images/flowalarm/v2-2-4/panou.webp" aria-label="Deschide imaginea: Panou">
+                  <img src="images/flowalarm/v2-2-4/panou.webp" alt="Panoul cu turele săptămânii și următoarea alarmă" width="1080" height="1920" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Panou</figcaption>
+              </figure>
+              <figure class="update-gallery-item">
+                <a href="images/flowalarm/v2-2-4/calendar.webp" aria-label="Deschide imaginea: Calendar">
+                  <img src="images/flowalarm/v2-2-4/calendar.webp" alt="Calendarul lunar cu trei schimburi și zile libere" width="1080" height="1920" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Calendar</figcaption>
+              </figure>
+              <figure class="update-gallery-item">
+                <a href="images/flowalarm/v2-2-4/caiet.webp" aria-label="Deschide imaginea: Caietul Zilei">
+                  <img src="images/flowalarm/v2-2-4/caiet.webp" alt="Cronologia activităților și lista de cumpărături" width="1080" height="1920" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Caietul Zilei</figcaption>
+              </figure>
+              <figure class="update-gallery-item">
+                <a href="images/flowalarm/v2-2-4/alarma.webp" aria-label="Deschide imaginea: Alarmă pe tot ecranul">
+                  <img src="images/flowalarm/v2-2-4/alarma.webp" alt="Alarmă activă cu butoane de amânare și oprire" width="1080" height="1920" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Alarmă pe tot ecranul</figcaption>
+              </figure>
+              <figure class="update-gallery-item">
+                <a href="images/flowalarm/v2-2-4/alarma-suprapusa.webp" aria-label="Deschide imaginea: Alarmă suprapusă">
+                  <img src="images/flowalarm/v2-2-4/alarma-suprapusa.webp" alt="Fereastra alarmei active peste un fundal estompat" width="1080" height="1920" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Alarmă suprapusă</figcaption>
+              </figure>
+            </div>
+            <div class="update-actions">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.alarmeinteligente.app&amp;hl=ro">Vezi FlowAlarm pe Google Play →</a>
+            </div>
+          </article>
+
+          <!-- VERSIUNEA ANTERIOARĂ -->
+          <article class="update-card">
+            <div class="update-header">
+              <div class="update-meta">
+                <span class="badge badge-creative">Versiune anterioară · Alpha</span>
                 <span class="update-version">v2.1.0</span>
               </div>
               <span class="update-date">Noiembrie 2026</span>
@@ -129,11 +193,11 @@
 
             <h2>La ce lucrez pentru versiunile viitoare</h2>
             <p class="update-summary">
-              Prioritățile curente înainte de lansarea publică, stabilite din nevoile reale ale utilizatorilor care lucrează în ture.
+              Direcțiile pentru versiunile viitoare, stabilite din nevoile reale ale utilizatorilor care lucrează în ture.
             </p>
 
             <ul class="showcase-points">
-              <li>Asistent de configurare pas cu pas (1–3 schimburi și rotații personalizate precum 24/72 sau 48/24)</li>
+              <li>Rafinarea ghidului de configurare și a rotațiilor personalizate</li>
               <li>Îmbunătățiri pentru Caietul Zilei și detecția suprapunerilor în program</li>
               <li>Pregătirea funcțiilor opționale Pro (ore suplimentare și partajarea programului)</li>
             </ul>
@@ -148,10 +212,10 @@
       <div class="container">
         <div class="now-panel">
           <div>
-            <span class="section-kicker">FEEDBACK TESTERI</span>
+            <span class="section-kicker">FEEDBACK UTILIZATORI</span>
             <h2>Ai observat ceva în ultima versiune?</h2>
             <p>
-              Trimite-mi un mesaj cu modelul telefonului și ce s-a întâmplat — rezolvările intră direct în următorul update.
+              Trimite-mi un mesaj cu modelul telefonului și ce s-a întâmplat. Feedbackul ajută la îmbunătățirea versiunilor viitoare.
             </p>
             <a class="support-email" href="mailto:ich.studio.support@gmail.com">ich.studio.support@gmail.com</a>
           </div>

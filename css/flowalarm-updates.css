@@ -1,0 +1,57 @@
+/* Galeria versiunii 2.2.4: stiluri locale, fără impact asupra celorlalte pagini. */
+.update-gallery-heading {
+  margin: 30px 0 8px;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 800;
+}
+.update-gallery-intro {
+  color: var(--muted);
+  margin: 0 0 18px;
+  font-size: 14px;
+}
+.update-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px 16px;
+}
+.update-gallery-item {
+  flex: 0 1 232px;
+  max-width: 100%;
+  margin: 0;
+  min-width: 0;
+}
+.update-gallery-item a {
+  display: block;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #152336;
+}
+.update-gallery-item a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
+}
+.update-gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+}
+.update-gallery-item figcaption {
+  text-align: center;
+  color: var(--muted);
+  padding-top: 8px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.update-actions {
+  margin-top: 28px;
+  text-align: center;
+}
+@media (max-width: 650px) {
+  .update-gallery-item { flex-basis: 280px; }
+  .update-actions .btn { width: 100%; text-align: center; }
+}
