@@ -359,6 +359,16 @@ h1, h2, h3 {
   gap: 24px;
 }
 
+.projects-grid-home {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 860px) {
+  .projects-grid-home {
+    grid-template-columns: 1fr;
+  }
+}
+
 .project-card {
   background-color: var(--white);
   border: 1px solid var(--line);
